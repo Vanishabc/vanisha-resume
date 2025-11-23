@@ -1,0 +1,241 @@
+/* Smooth transitions */
+* {
+    transition: all 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+
+/* Aqua animated gradient */
+.animated-bg {
+    background: linear-gradient(270deg, #00eaff, #007bff, #00a2ff);
+    background-size: 600% 600%;
+    animation: gradientMove 12s ease infinite;
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Page fade-in */
+body {
+    opacity: 0;
+    animation: bodyFade 1s ease forwards;
+}
+
+@keyframes bodyFade {
+    to { opacity: 1; }
+}
+
+/* NAVBAR */
+nav {
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a.active {
+    color: #00eaff;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    color: white;
+    padding: 20px 0;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+/* GLASSMORPHISM EFFECT */
+.glass {
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 30px auto;
+    width: 85%;
+    color: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* TABLE DESIGN */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+}
+
+table th, table td {
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 10px;
+}
+
+/* Scroll reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Fade-in */
+body {
+    opacity: 1;
+}
+
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: white;
+    margin-top: 20px;
+}
+body {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  font-family: Arial, sans-serif;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+nav a {
+  margin: 0 15px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+/* Content Box */
+.container {
+  width: 80%;
+  margin: auto;
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+/* Titles */
+.title {
+  text-align: center;
+  font-size: 35px;
+  letter-spacing: 1px;
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 1.2s ease-in;
+}
+
+.slide-up {
+  animation: slideUp 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Skills */
+.skill-card {
+  margin: 25px 0;
+}
+
+.bar {
+  width: 100%;
+  height: 12px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+}
+
+.fill {
+  height: 12px;
+  background: yellow;
+  border-radius: 10px;
+  animation: grow 2s ease-out;
+}
+
+@keyframes grow {
+  from { width: 0%; }
+  to { width: inherit; }
+}
+
+/* Contact Form */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.btn {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: yellow;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: orange;
+}
